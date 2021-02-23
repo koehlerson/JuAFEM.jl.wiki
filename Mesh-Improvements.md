@@ -8,6 +8,7 @@ Tendencially we should also change the interface for accessing mesh information 
 ### Conceptual Problems
 1. Redundancy of geometric basis in problems with multiple fields -> Error prone, since for using different ansatz/test orders we must always enforce manually that we use the correct geometric ansatz for each field.
 1. There is a hard dependency between mesh geometry and geometric interpolation anyway.
+1. Incompatible with non-nodal FEM
 
 ### Current examples
 1. Also error prone from developer perspective 
