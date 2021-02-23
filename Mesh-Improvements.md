@@ -1,6 +1,6 @@
 General Idea: Factor out mesh out of the framework - enforce modularity.
 
-## Problems with Current Appraoch
+## Problems with Current Approach
 
 ### Conceptual Problems
 1. Redundancy of geometric basis in problems with multiple fields -> Error prone, since for using different ansatz/test orders we must always enforce manually that we use the correct geometric ansatz for each field.
