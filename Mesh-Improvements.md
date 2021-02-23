@@ -7,7 +7,7 @@ General Idea: Factor out mesh out of the framework - enforce modularity.
 1. There is a hard dependency between mesh geometry and geometric interpolation anyway.
 
 ### Current examples
-1. Also error prone from developer perspecive 
+1. Also error prone from developer perspective 
     * https://github.com/KristofferC/JuAFEM.jl/pull/316
     * https://github.com/KristofferC/JuAFEM.jl/pull/317
     * https://github.com/KristofferC/JuAFEM.jl/pull/320
