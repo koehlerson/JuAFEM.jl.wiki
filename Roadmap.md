@@ -8,4 +8,4 @@
 * [ ] Matrix-free example + GPU
 
 * [ ] HDF5 storage integration
-* [ ] DifferentialEquations.jl example
+* [x] DifferentialEquations.jl example
