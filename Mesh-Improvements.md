@@ -1,7 +1,7 @@
 General Idea: Factor out mesh out of the framework - enforce modularity. 
 From a software perspective we can cleanly separate the mesh from the actual finite element code, as we can see the mesh as some kind of dependency.
 Having the mesh as a fully separate entity we can reuse more infrastructure if we interchange the actual mesh implementation, e.g. if we exchange the current simple, conforming, "Lagrangian mesh" with spline based meshes or non-conforming meshes.
-Tendencially we should also change the interface for accessing mesh information to be e.g. of the form "faces(element, grid)" as may allow optimizations for non-trivial grid types.
+Tendencially we should also change the interface for accessing mesh information to be e.g. of the form "faces(element, grid)" as may allow optimizations for non-trivial grid types (e.g. distributed grids or nc grids).
 
 ## Problems with Current Approach
 
