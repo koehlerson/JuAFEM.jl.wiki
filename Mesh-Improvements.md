@@ -3,5 +3,6 @@ General Idea: Factor out mesh out of the framework - enforce modularity.
 Problems with current appraoch:
 1. Redundancy of geometric basis in problems with multiple fields -> Error prone, since for using different ansatz/test orders we must always enforce manually that we use the correct geometric ansatz for each field.
 1. There is a hard dependency between mesh geometry and geometric interpolation anyway.
-1. Also error prone from developer perspecive (e.g. https://github.com/KristofferC/JuAFEM.jl/pull/320)
+1. Also error prone from developer perspecive (e.g. https://github.com/KristofferC/JuAFEM.jl/pull/316, https://github.com/KristofferC/JuAFEM.jl/pull/317, https://github.com/KristofferC/JuAFEM.jl/pull/320)
 1. Local coordinate and element search somewhat dependent on "Cell*Values" (https://github.com/Ljon4ik4/FEMRefinements.jl/blob/main/examples/HeatEquation.jl#L90-L122).
+1. For high order AMR we need the geometric ansatz in the mesh anyway
