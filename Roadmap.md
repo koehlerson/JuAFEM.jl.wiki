@@ -6,6 +6,7 @@
 * [ ] Infrastructure for elements of codimension > 0 (e.g. Jacobians from 3D hex to quad or line)
 * [ ] Finalize AMR prototype by implementing a "NC dof handler" and check with non-linear geometry.
 * [ ] Matrix-free example + GPU
+* [ ] Space-Time elements
 
 * [ ] HDF5 storage integration
 * [x] DifferentialEquations.jl example
